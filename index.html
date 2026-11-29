@@ -962,6 +962,68 @@ section.bandas::before{display:none}
 .fin-aro.b{width:98%;border-color:rgba(143,184,255,.18);animation-duration:46s;animation-direction:reverse}
 .fin-foto img{position:relative;height:78%;width:auto;filter:drop-shadow(0 40px 50px rgba(0,0,0,.7));animation:levita 6s ease-in-out infinite}
 #tab-final .siguiente{margin-top:34px}
+
+/* ===== Estilo Glasshaven: App y Redes ===== */
+@font-face{font-family:Ancha;src:url(assets/fonts/Archivo-wdth.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+.gh-zona{background:linear-gradient(180deg,#6A7B89 0%,#4C5B68 35%,#36424D 70%,#2A333C 100%);padding-top:70px;padding-bottom:70px;margin-top:80px}
+.decision.gh{margin-top:0;scroll-margin-top:90px}
+.decision.gh+.decision.gh{margin-top:70px}
+.gh-banner,.gh-panel{border-radius:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.gh-banner{position:relative;height:clamp(360px,38vw,520px);overflow:hidden;color:#fff;font-family:Ancha;font-stretch:125%}
+.gh-app{background:radial-gradient(ellipse at 70% 80%,rgba(47,123,255,.35),transparent 55%),linear-gradient(180deg,rgba(10,14,20,.35),rgba(10,14,20,.75)),url(assets/web/bg_lampara.webp) center/cover}
+.gh-ig{background:#111}
+.gh-collage{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr)}
+.gh-collage img{width:100%;height:100%;object-fit:cover;filter:brightness(.3) saturate(.7) blur(1px)}
+.gh-ig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.05) 40%,rgba(0,0,0,.6));z-index:1}
+.gh-tag{position:absolute;left:34px;top:24px;font-size:12px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:#DDE3EA;z-index:2}
+.gh-nav{position:absolute;right:34px;top:24px;display:flex;gap:22px;font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#C9D1DA;z-index:2}
+.gh-nav .on{color:#fff;border-bottom:1px solid #fff}
+.gh-titulo{position:absolute;left:30px;right:30px;top:52px;z-index:2;font-family:Ancha;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(40px,6.6vw,104px);line-height:.95;letter-spacing:-1px;color:#fff}
+.gh-phones{position:absolute;right:21%;bottom:-6%;width:44%;z-index:1;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.gh-lema,.gh-lugar{position:absolute;bottom:30px;z-index:2;text-transform:uppercase;font-weight:500;letter-spacing:.5px}
+.gh-lema{left:34px;font-size:clamp(16px,1.6vw,22px);line-height:1.15}
+.gh-lugar{right:34px;font-size:13px}
+.gh-panel{background:#1C2124;color:#E9EDF0;padding:44px 50px;margin-top:26px}
+@media (max-width:760px){.gh-panel{padding:28px 22px}}
+.gh-cab{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:end;margin-bottom:30px}
+@media (max-width:900px){.gh-cab{grid-template-columns:1fr;gap:10px}}
+.gh-cab p{color:#9AA3AA;font-size:14.5px;max-width:520px;justify-self:end}
+.gh-cab p b{color:#E9EDF0}
+.gh-h{font-family:Ancha;font-stretch:125%;font-weight:500;text-transform:uppercase;font-size:clamp(30px,3.6vw,50px);line-height:1;letter-spacing:-.5px;color:#fff}
+.gh-fila{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media (max-width:900px){.gh-fila{grid-template-columns:1fr 1fr}}
+.gh-img{height:300px;overflow:hidden;border-radius:3px;background:#0F1214}
+.gh-img img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
+.gh-img.cuadrada{height:auto;aspect-ratio:1}
+.gh-item:hover .gh-img img{transform:scale(1.05)}
+.gh-num{display:block;font-family:Ancha;font-stretch:125%;font-weight:300;font-size:clamp(28px,2.6vw,38px);margin:18px 0 6px;color:#fff}
+.gh-item b{display:block;font-family:Ancha;font-stretch:125%;font-weight:500;font-size:12.5px;letter-spacing:.5px;text-transform:uppercase;color:#fff}
+.gh-item p{font-size:12.5px;color:#8E979E;margin-top:6px;line-height:1.45}
+.gh-plan{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+@media (max-width:980px){.gh-plan{grid-template-columns:1fr}}
+.gh-sub{font-family:Ancha;font-stretch:125%;font-weight:500;text-transform:uppercase;font-size:clamp(15px,1.4vw,19px);color:#fff;margin:20px 0 14px}
+.gh-tabla div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.28);font-size:14px;color:#C9D0D5}
+.gh-tabla b{font-weight:600;color:#fff;text-align:right}
+.gh-dato{margin-top:26px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8E979E}
+.gh-p{font-size:14.5px;color:#9AA3AA}
+.gh-p b{color:#E9EDF0}
+.gh-mini{font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:#8E979E}
+.gh-sim{background:#14181A;border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:28px}
+.gh-sim h4{font-family:Ancha;font-stretch:125%;font-weight:500;font-size:22px;text-transform:uppercase;margin:6px 0 6px;color:#fff}
+.gh-sim input[type=range]{background:linear-gradient(90deg,#fff var(--p,40%),rgba(255,255,255,.12) var(--p,40%))}
+.gh-sim input[type=range]::-webkit-slider-thumb{border-color:#fff;background:#1C2124;box-shadow:none}
+.gh-sim .slider-fila output{font-family:Ancha;font-stretch:125%;font-weight:400;color:#fff}
+.gh-sim .extra{border-radius:3px;background:transparent;border:1px solid rgba(255,255,255,.25);color:#C9D0D5;font-weight:500;font-size:12.5px}
+.gh-sim .extra[aria-pressed="true"]{background:#fff;color:#1C2124;border-color:#fff}
+.gh-sim .total-notas b{font-family:Ancha;font-stretch:125%;font-weight:300;color:#fff}
+.gh-sim .total-notas span{color:#8E979E;text-transform:uppercase;letter-spacing:1px;font-size:13px}
+.gh-sim .premio{background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:3px;color:#fff;opacity:.45;filter:grayscale(1)}
+.gh-sim .premio b{color:#fff;font-size:12px}
+.gh-sim .premio span{color:#8E979E}
+.gh-sim .premio.ok{opacity:1;filter:none;background:rgba(255,255,255,.08);border-color:#fff;box-shadow:none;transform:none}
+.gh-movil{text-align:center}
+.gh-movil img{width:min(330px,100%);margin:0 auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
+.gh-movil span{display:block;margin-top:10px;font-size:12px;color:#8E979E;text-align:right}
 </style>
 </head>
 <body>
@@ -1326,51 +1388,106 @@ section.bandas::before{display:none}
    <div class="promo" id="promo"></div>
   </div>
 
-  <!-- 2 App -->
-  <div class="decision" id="d2">
-   <div class="dec-cab" data-r><span class="n">2</span><div><h3>App JORDÁNMUSIK y el Club de Notas</h3><p>Una app propia para ver productos, recibir ofertas y sumar <b>Notas</b>, los puntos del club, igual que las Coronas de Burger King: se ganan comprando y participando y se cambian por premios.</p><span class="el-dato">Hasta ahora, el cliente compraba y no había forma de que volviera</span></div></div>
-   <div class="app-zona">
-    <div data-r="izq">
-     <div class="movil app"><div class="pantalla"><div class="carrusel" id="carrusel"><img src="assets/web/app1.webp" alt="App: inicio"><img src="assets/web/app2.webp" alt="App: producto"><img src="assets/web/app3.webp" alt="App: mis Notas"><img src="assets/web/app4.webp" alt="App: premios"></div></div></div>
-     <div class="puntos-car" id="puntos-car"></div>
+  <div class="sangrado gh-zona">
+  <!-- 2 App (estilo Glasshaven) -->
+  <div class="decision gh" id="d2">
+   <div class="gh-banner gh-app" data-r>
+    <span class="gh-tag">↗ Decisión 02</span>
+    <div class="gh-nav"><span class="on">App</span><span>Notas</span><span>Premios</span><span>Tienda</span><span>Perfil</span></div>
+    <h3 class="gh-titulo">Club Jordánmusik</h3>
+    <img class="gh-phones" src="assets/web/app_pantallas.webp" alt="Pantallas de la app JORDÁNMUSIK">
+    <p class="gh-lema">Un club que<br>premia volver</p>
+    <p class="gh-lugar">Cartagena · Granada</p>
+   </div>
+   <div class="gh-panel" data-r>
+    <div class="gh-cab"><h4 class="gh-h">Cómo funciona</h4><p>Una app propia para ver productos, recibir ofertas y sumar <b>Notas</b>, los puntos del club, igual que las Coronas de Burger King: se ganan comprando y participando y se cambian por premios.</p></div>
+    <div class="gh-fila">
+     <div class="gh-item"><div class="gh-img"><img src="assets/web/app1.webp" alt="App: inicio"></div><span class="gh-num">01</span><b>Inicio</b><p>Saluda al cliente, le enseña sus Notas y las ofertas del momento.</p></div>
+     <div class="gh-item"><div class="gh-img"><img src="assets/web/app2.webp" alt="App: producto"></div><span class="gh-num">02</span><b>Producto</b><p>La ficha de los JORDÁNPODS con su precio y las Notas que suma.</p></div>
+     <div class="gh-item"><div class="gh-img"><img src="assets/web/app3.webp" alt="App: mis Notas"></div><span class="gh-num">03</span><b>Mis Notas</b><p>Un código QR para sumar Notas en tienda y el historial de movimientos.</p></div>
+     <div class="gh-item"><div class="gh-img"><img src="assets/web/app4.webp" alt="App: premios"></div><span class="gh-num">04</span><b>Premios</b><p>Las Notas se cambian por almohadillas, funda, cupones o batería.</p></div>
     </div>
-    <div class="tarjeta simulador" data-r="der">
-     <span class="etiqueta" style="font-size:11.5px">Pruébalo</span>
-     <h4 style="margin-top:8px">¿Cuántas Notas ganarías?</h4>
-     <p style="color:var(--muted);font-size:15px;margin-top:4px">1 € gastado = 1 Nota. Mueve la barra y marca lo que harías.</p>
+   </div>
+   <div class="gh-panel gh-plan" data-r>
+    <div>
+     <h4 class="gh-h">Club de Notas</h4>
+     <p class="gh-sub">1 € gastado = 1 Nota</p>
+     <div class="gh-tabla">
+      <div><span>Registrarse en la app</span><b>+20</b></div>
+      <div><span>Dejar una reseña</span><b>+10</b></div>
+      <div><span>Responder una encuesta</span><b>+15</b></div>
+      <div><span>Mes de tu cumpleaños</span><b>x2</b></div>
+      <div><span>Black Friday</span><b>x2</b></div>
+     </div>
+     <p class="gh-sub" style="margin-top:34px">Los premios</p>
+     <div class="gh-tabla">
+      <div><span>Almohadillas de repuesto</span><b>40 Notas</b></div>
+      <div><span>Funda de transporte</span><b>60 Notas</b></div>
+      <div><span>Cupón de 10 €</span><b>100 Notas</b></div>
+      <div><span>Cambio de batería</span><b>150 Notas</b></div>
+     </div>
+     <p class="gh-dato">El dato · Hasta ahora, el cliente compraba y no había forma de que volviera.</p>
+    </div>
+    <div class="gh-sim simulador">
+     <span class="gh-mini">Pruébalo</span>
+     <h4>¿Cuántas Notas ganarías?</h4>
+     <p class="gh-p">Mueve la barra y marca lo que harías.</p>
      <div class="slider-fila"><input type="range" id="gasto" min="0" max="250" step="1" value="79" aria-label="Euros gastados"><output id="gasto-v">79 €</output></div>
      <div class="extras" id="extras">
-      <button class="extra" data-n="20" aria-pressed="true">📲 Registrarme +20</button>
-      <button class="extra" data-n="10" aria-pressed="true">⭐ Dejar reseña +10</button>
-      <button class="extra" data-n="15" aria-pressed="true">📝 Responder encuesta +15</button>
-      <button class="extra" data-x="2" aria-pressed="false">🖤 Comprar en Black Friday x2</button>
+      <button class="extra" data-n="20" aria-pressed="true">Registrarme +20</button>
+      <button class="extra" data-n="10" aria-pressed="true">Dejar reseña +10</button>
+      <button class="extra" data-n="15" aria-pressed="true">Responder encuesta +15</button>
+      <button class="extra" data-x="2" aria-pressed="false">Black Friday x2</button>
      </div>
      <div class="total-notas"><b id="notas">124</b><span>Notas</span></div>
      <div class="escalera" id="escalera">
-      <div class="premio" data-p="40"><div>🎧</div><b>Almohadillas</b><span>40 Notas</span></div>
-      <div class="premio" data-p="60"><div>👜</div><b>Funda</b><span>60 Notas</span></div>
-      <div class="premio" data-p="100"><div>🏷️</div><b>Cupón de 10 €</b><span>100 Notas</span></div>
-      <div class="premio" data-p="150"><div>🔋</div><b>Cambio de batería</b><span>150 Notas</span></div>
+      <div class="premio" data-p="40"><div>🎧</div><b>Almohadillas</b><span>40</span></div>
+      <div class="premio" data-p="60"><div>👜</div><b>Funda</b><span>60</span></div>
+      <div class="premio" data-p="100"><div>🏷️</div><b>Cupón 10 €</b><span>100</span></div>
+      <div class="premio" data-p="150"><div>🔋</div><b>Batería</b><span>150</span></div>
      </div>
-     <p style="margin-top:16px;font-size:14.5px;color:#D3DAEC"><b class="gold">Ejemplo:</b> Lucía se registra, compra sus JORDÁNPODS por 79 €, deja una reseña y responde la encuesta: <b>124 Notas</b>. Ya tiene un cupón de 10 € para volver.</p>
+     <p class="gh-p" style="margin-top:16px"><b>Ejemplo:</b> Lucía se registra, compra sus JORDÁNPODS por 79 €, deja una reseña y responde la encuesta: <b>124 Notas</b>. Ya tiene un cupón de 10 € para volver.</p>
     </div>
    </div>
   </div>
 
-  <!-- 3 Redes -->
-  <div class="decision" id="d3">
-   <div class="dec-cab" data-r><span class="n">3</span><div><h3>Redes sociales: Instagram, TikTok y Facebook</h3><p>Si nuestros clientes se informan en redes, nosotros tenemos que estar allí. La web es el canal que más vende, y las redes son la puerta que lleva hasta ella.</p><span class="el-dato">El 63 % lee reseñas y el 41 % mira TikTok antes de comprar</span></div></div>
-   <div class="redes-zona">
-    <div>
-     <div class="tres">
-      <div class="tarjeta" data-r><div>📣</div><b>Publicidad</b><p>Productos, ofertas y novedades donde nuestro cliente ya está mirando.</p></div>
-      <div class="tarjeta" data-r style="transition-delay:.1s"><div>🎁</div><b>Sorteos</b><p>Concursos para ganar seguidores y que se hable de la marca.</p></div>
-      <div class="tarjeta" data-r style="transition-delay:.2s"><div>💬</div><b>Información</b><p>Reseñas, tutoriales y respuestas: generar confianza.</p></div>
-     </div>
-     <div class="ejemplo" data-r style="margin-top:16px"><div class="persona"><span class="avatar">📱</span><div><b>Un sorteo en Instagram</b><span>@jordanmusik</span></div></div><p>Sorteamos unos JORDÁNPODS. Para participar hay que <b>seguir la cuenta y etiquetar a dos amigos</b>. Cada persona que participa trae a dos más que quizá nunca habían oído hablar de nosotros. Así, ese 39 % que no nos conoce empieza a bajar.</p></div>
-    </div>
-    <div data-r="der"><img class="ig-img" src="assets/web/instagram.webp" alt="Perfil de Instagram @jordanmusik"></div>
+  <!-- 3 Redes (estilo Glasshaven) -->
+  <div class="decision gh" id="d3">
+   <div class="gh-banner gh-ig" data-r>
+    <div class="gh-collage" aria-hidden="true"><img src="assets/web/ig_post1.webp" alt=""><img src="assets/web/ig_bf.webp" alt=""><img src="assets/web/ig_producto.webp" alt=""><img src="assets/web/ig_granada.webp" alt=""><img src="assets/web/ig_encuesta.webp" alt=""><img src="assets/web/ig_club.webp" alt=""><img src="assets/web/ig_post7.webp" alt=""><img src="assets/web/ig_cancion.webp" alt=""></div>
+    <span class="gh-tag">↗ Decisión 03</span>
+    <div class="gh-nav"><span class="on">Instagram</span><span>TikTok</span><span>Facebook</span></div>
+    <h3 class="gh-titulo">@jordanmusik</h3>
+    <p class="gh-lema">Tu música,<br>en tus redes</p>
+    <p class="gh-lugar">23 mil seguidores</p>
    </div>
+   <div class="gh-panel" data-r>
+    <div class="gh-cab"><h4 class="gh-h">Qué publicamos</h4><p>Si nuestros clientes se informan en redes, nosotros tenemos que estar allí. La web es el canal que más vende, y las redes son la puerta que lleva hasta ella.</p></div>
+    <div class="gh-fila">
+     <div class="gh-item"><div class="gh-img cuadrada"><img src="assets/web/ig_producto.webp" alt="Publicación de producto"></div><span class="gh-num">01</span><b>Publicidad</b><p>Productos, ofertas y novedades donde el cliente ya está mirando.</p></div>
+     <div class="gh-item"><div class="gh-img cuadrada"><img src="assets/web/ig_post1.webp" alt="Publicación de sorteo"></div><span class="gh-num">02</span><b>Sorteos</b><p>Gana unos JORDÁNPODS: sigue la cuenta y etiqueta a dos amigos.</p></div>
+     <div class="gh-item"><div class="gh-img cuadrada"><img src="assets/web/ig_club.webp" alt="Publicación informativa"></div><span class="gh-num">03</span><b>Información</b><p>El Club de Notas, la tienda de Granada y respuestas a las dudas.</p></div>
+     <div class="gh-item"><div class="gh-img cuadrada"><img src="assets/web/ig_post7.webp" alt="Reseña de una clienta"></div><span class="gh-num">04</span><b>Reseñas</b><p>Clientes reales con sus cascos: la mejor publicidad es una reseña.</p></div>
+    </div>
+   </div>
+   <div class="gh-panel gh-plan" data-r>
+    <div>
+     <h4 class="gh-h">El perfil</h4>
+     <p class="gh-sub">Datos del perfil y de la encuesta</p>
+     <div class="gh-tabla">
+      <div><span>Seguidores</span><b>23 mil</b></div>
+      <div><span>Publicaciones</span><b>186</b></div>
+      <div><span>Redes</span><b>Instagram · TikTok · Facebook</b></div>
+      <div><span>Leen reseñas antes de comprar</span><b>63 %</b></div>
+      <div><span>Miran TikTok antes de comprar</span><b>41 %</b></div>
+      <div><span>Todavía no conocen JORDÁNPODS</span><b>39 %</b></div>
+     </div>
+     <p class="gh-sub" style="margin-top:34px">Ejemplo: un sorteo</p>
+     <p class="gh-p">Sorteamos unos JORDÁNPODS. Para participar hay que <b>seguir la cuenta y etiquetar a dos amigos</b>. Cada persona que participa trae a dos más que quizá nunca habían oído hablar de nosotros. Así, ese 39 % que no nos conoce empieza a bajar.</p>
+    </div>
+    <div class="gh-movil"><img src="assets/web/instagram.webp" alt="Perfil de Instagram @jordanmusik"><span>@jordanmusik</span></div>
+   </div>
+  </div>
   </div>
 
   <!-- 4 Influencer -->
@@ -1739,11 +1856,6 @@ $$('#meses .mes').forEach(b=>b.addEventListener('click',()=>pintaPromo(+b.datase
 pintaPromo(10);
 
 /* ---------- DECISIÓN 2: app ---------- */
-let car=0;const carN=4;
-$('#puntos-car').innerHTML=Array.from({length:carN},(_,i)=>`<button aria-label="Pantalla ${i+1}" aria-pressed="${i===0}"></button>`).join('');
-function irCar(i){car=i;$('#carrusel').style.transform=`translateX(-${i*100}%)`;$$('#puntos-car button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
-$$('#puntos-car button').forEach((b,i)=>b.addEventListener('click',()=>{irCar(i);clearInterval(carT);carT=setInterval(()=>irCar((car+1)%carN),3500)}));
-let carT=setInterval(()=>irCar((car+1)%carN),3500);
 function calcNotas(){
   const g=+$('#gasto').value;$('#gasto-v').textContent=g+' €';$('#gasto').style.setProperty('--p',(g/250*100)+'%');
   let x=1,extra=0;$$('#extras .extra').forEach(b=>{if(b.getAttribute('aria-pressed')==='true'){if(b.dataset.x)x=+b.dataset.x;else extra+=+b.dataset.n}});
